@@ -1,0 +1,37 @@
+.login-container {
+    background-color: #1e1e2f; /* Dark purple-blue theme */
+    color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    max-width: 400px;
+    margin: 5rem auto;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+
+.login-container h2 {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 10px;
+    margin: 0.5rem 0;
+    border: none;
+    border-radius: 5px;
+}
+
+.login-container button {
+    width: 100%;
+    padding: 10px;
+    background-color: #4f46e5; /* Indigo */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.login-container button:hover {
+    background-color: #3730a3;
+}
